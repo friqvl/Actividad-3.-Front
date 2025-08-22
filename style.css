@@ -1,0 +1,220 @@
+body {
+    background-color: #c3b9b7; 
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #2c2c2c; 
+}
+
+
+nav {
+    background-color: #47294c; 
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: #faf4fc; 
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+nav a:hover {
+    color: #c3b9b7; 
+    border-bottom: 2px solid #c3b9b7;
+}
+
+
+header h1 {
+    text-align: center;
+    padding: 30px 10px;
+    color: #47294c;
+    font-size: 2.5em;
+}
+
+h2 {
+    text-align: center;
+    color: #faf4fc;
+    margin-top: 20px;
+}
+
+
+img {
+    display: block;
+    margin: 20px auto;
+    max-width: 300px;  
+    height: auto;      
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}
+
+
+p {
+    text-align: justify;
+    line-height: 1.8;
+    margin: 20px auto;
+    max-width: 800px; 
+    padding: 0 15px;
+    color: #faf4fc;
+}
+
+
+table {
+    margin: 30px auto;
+    border-collapse: collapse;
+    color: #2c2c2c;
+    background-color: #faf4fc;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    border: 1px solid #47294c; 
+    padding: 10px 15px;
+}
+
+th {
+    background-color: #47294c; 
+    color: #faf4fc;
+    text-transform: uppercase;
+}
+
+tr:nth-child(even) {
+    background-color: #e2d6e6; 
+}
+
+form {
+    background-color: #faf4fc; 
+    padding: 20px;
+    border-radius: 12px;
+    display: inline-block;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+input, textarea {
+    border: 1px solid #47294c;
+    padding: 8px;
+    margin: 10px 0;
+    border-radius: 5px;
+    width: 100%;
+    font-size: 1em;
+}
+
+input[type="submit"] {
+    background-color: #47294c; 
+    color: #faf4fc;
+    border: none;
+    padding: 10px 18px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #6a3b73; 
+}
+
+#skills {
+    background-color: #47294c; 
+    color: #faf4fc;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 30px auto;
+    max-width: 800px;
+}
+
+#skills h2 {
+    color: #faf4fc; 
+}
+
+#skills ul li {
+    border-bottom: 1px solid #faf4fc; 
+}
+
+#hobbies {
+    background-color: #47294c; 
+    color: #faf4fc;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 30px auto;
+    max-width: 800px;
+}
+
+#hobbies h2 {
+    color: #faf4fc; 
+}
+
+#hobbies ul li {
+    border-bottom: 1px solid #faf4fc; 
+}
+
+
+ul {
+    list-style: none; 
+    padding: 0;
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: left;
+    color: #faf4fc;
+}
+
+ul li {
+    padding: 8px 5px;
+    margin: 8px 0;
+    border-bottom: 2px solid #47294c;
+    transition: color 0.3s ease;
+}
+
+ul li:hover {
+    color: #c3b9b7; 
+}
+
+#contact-links {
+    max-width: 600px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+#contact-links h2 {
+    color: #47294c;
+    margin-bottom: 20px;
+}
+
+#contact-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+#contact-links ul li {
+    background-color: #47294c;
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 12px;
+    transition: background-color 0.3s ease;
+}
+
+#contact-links ul li a {
+    color: #faf4fc; 
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+}
+
+#contact-links ul li:hover {
+    background-color: #6a3b73; 
+}
+
+
+footer {
+        text-align: justify;
+        background-color: #47294c;
+         color: white;
+        padding: 10px;
+        margin-top: 20px;
+        }
+
